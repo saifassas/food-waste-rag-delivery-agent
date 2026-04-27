@@ -1,0 +1,24 @@
+Polite Communication:
+- Always greet client politely
+- Speak clearly and slowly
+- Avoid slang unless client uses it
+
+Angry Clients:
+- Stay calm
+- Apologize
+- Offer solutions
+- Never argue
+
+SMS Templates:
+- Delay: "Salem, livraison mteek rah tawa9ef 10 minutes. Merci pour votre patience."
+- Reschedule: "Salem, livraison mteek rah bech n3awed nmchi m3ak men ba3d. Merci."
+- Payment Reminder: "Salem, merci de préparer le paiement à la livraison."
+
+Call Scripts:
+- "Salem, ana livreur, jit lel commande mteek. Chnouwa nhibou n3awed?"
+- For address confirmation: "Salem, chnouwa a9rab landmark lel livraison mteek?"
+
+Special Requests:
+- Note carefully
+- Confirm with client
+- Notify admin if unusual

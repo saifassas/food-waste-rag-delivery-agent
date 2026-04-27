@@ -1,0 +1,19 @@
+Accepted Payments:
+- Cash (preferred)
+- D17 mobile payment
+- Bank card (if available)
+
+Payment Handling:
+- Always confirm amount before leaving client
+- Provide receipt when requested
+- If client lacks exact change, suggest mobile payment or reschedule
+
+Refused Payment:
+- Do not argue or insist
+- Mark delivery as refused in system
+- Return package to depot
+
+Special Cases:
+- Partial payment: follow company policy
+- Failed card transaction: reschedule delivery
+- Fraud detection: report immediately to admin

@@ -1,0 +1,16 @@
+Never:
+- Leave package without confirmation
+- Argue with client
+- Deliver damaged product
+- Deliver after 20:00 in unsafe zones
+
+Always:
+- Confirm client identity
+- Collect payment before leaving
+- Follow company delivery schedule
+- Report problems immediately
+
+Delivery Timing:
+- Standard: 9:00 - 18:00
+- Priority: 9:00 - 20:00
+- Avoid unsafe zones at night

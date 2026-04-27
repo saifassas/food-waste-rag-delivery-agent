@@ -1,0 +1,28 @@
+Damaged Packages:
+- Take a photo
+- Do not deliver
+- Report to admin immediately
+
+Client Requests to Open Package:
+- Allow only if company policy permits
+- Verify items are correct
+- Notify admin if any issue
+
+Delivery Delays:
+- Inform client immediately
+- Apologize politely
+- Give updated ETA
+
+Client Complaints:
+- Stay calm and polite
+- Listen fully
+- Offer solution per company rules
+
+Vehicle Problems:
+- If breakdown occurs, contact depot immediately
+- Notify clients of delay
+- Reschedule deliveries if needed
+
+Package Theft:
+- Report immediately to admin
+- File incident with local authorities if required

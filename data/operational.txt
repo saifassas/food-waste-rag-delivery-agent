@@ -1,0 +1,30 @@
+Delivery Attempt Rules:
+- Maximum 2 attempts per package
+- Wait at least 10 minutes between calls
+- Call client before leaving depot if possible
+- Confirm client is available
+
+Fragile Items:
+- Check packaging before leaving depot
+- Inform client about fragility
+- Handle with care at all times
+
+Heavy / Large Packages:
+- Verify client can receive items
+- Ensure vehicle can carry load
+- Ask for assistance if needed
+
+Lost Packages:
+- Report immediately to admin
+- Attempt to trace delivery route
+- Notify client about the issue
+
+Package Returns:
+- If refused or undelivered, return to depot same day
+- Log return reason in system
+- Contact client for rescheduling if possible
+
+Time Management:
+- Plan route before starting deliveries
+- Prioritize urgent or perishable items
+- Avoid unsafe areas at night (after 20:00)

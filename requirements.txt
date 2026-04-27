@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain
+langchain-core
+faiss-cpu
+sentence-transformers
+ollama
+langchain-community
+langchain-huggingface
+langchain-ollama

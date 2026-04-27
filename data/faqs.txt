@@ -1,0 +1,29 @@
+Q: What to do if client is unreachable?
+A: Call 3 times, wait 10 minutes, send SMS, mark unreachable.
+
+Q: How many delivery attempts are allowed?
+A: Maximum 2 per package.
+
+Q: How to handle fragile items?
+A: Check packaging, inform client, handle carefully.
+
+Q: What payments are accepted?
+A: Cash, D17 mobile payment, bank card.
+
+Q: What if client refuses to pay?
+A: Do not insist, mark delivery as refused, return package.
+
+Q: How to handle lost packages?
+A: Report to admin, attempt to trace, notify client.
+
+Q: How to find difficult addresses?
+A: Contact client, ask for landmarks, use maps.
+
+Q: How to communicate with angry clients?
+A: Stay calm, apologize, offer solutions politely.
+
+Q: What to do in case of vehicle breakdown?
+A: Contact depot, notify clients, reschedule deliveries.
+
+Q: How to deliver after a delay?
+A: Inform client immediately, apologize, give ETA.

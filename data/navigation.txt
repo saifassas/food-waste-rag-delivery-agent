@@ -1,0 +1,19 @@
+Address Issues:
+- Call client to confirm address
+- Ask for landmarks or WhatsApp location
+- Use Google Maps / Waze for routing
+
+Difficult Locations:
+- Contact client if GPS is unclear
+- Plan route to avoid traffic jams
+- Avoid restricted or unsafe areas
+
+Remote Areas:
+- Inform client of expected delay
+- Ensure vehicle has sufficient fuel
+- Keep backup contact for assistance
+
+Traffic & Weather:
+- Check traffic apps before departure
+- Adjust route in case of heavy traffic or rain
+- Avoid unsafe roads at night
